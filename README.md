@@ -8,8 +8,8 @@ I ride a 1987 Yamaha QT50 around Charleston and do my own maintenance and repair
 
 ## Try the rear wheel
 
-1. [Select the rear wheel](https://sbcarlton.com/yamahopper/index.html#explore/rear). Orbit the bike, switch between six camera angles or isolate the assembly to see what sits behind it.
-2. [Open its maintenance guide](https://sbcarlton.com/yamahopper/index.html#maintenance/rear). Compare the parts drawings, check which model years each source covers and save an inspection item. Bookmarks and checks stay in this browser.
+1. [Select the rear wheel](https://sbcarlton.com/yamahopper/index.html#explore/rear). Orbit the bike, switch between six camera angles or isolate the rear wheel to examine it on its own.
+2. [Open its maintenance guide](https://sbcarlton.com/yamahopper/index.html#maintenance/rear). Compare the parts drawings, check which model years each source covers, save the guide and check off an inspection item. Bookmarks and checks stay in this browser.
 3. On a phone, [search Maintenance](https://sbcarlton.com/yamahopper/index.html#maintenance) by part or symptom. Entering here skips the model download. The guides also work without WebGL.
 
 [From the Carrot to Charleston](https://sbcarlton.com/yamahopper/index.html#history) follows the bike’s history through period publications and three contemporary AI-generated illustrations.
