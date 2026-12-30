@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Yamahopper · QT50 Owner’s Companion</title>
+<meta name="description" content="Explore Samuel Carlton’s 1987 Yamaha QT50 in 3D, browse maintenance guides and trace the Yamahopper’s history from Japan to Charleston.">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><a href="https://sbcarlton.com/projects/yamahopper"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>Case study</a>
+<nav aria-label="Owner’s companion"><a href="#explore">Explore</a><a href="#maintenance">Maintenance</a><a href="#history">History</a></nav>
+<div class="signature">Samuel Carlton</div></header>
+<main>
+<div id="explore" class="explorer" tabindex="-1">
+<section class="art" aria-label="Interactive Yamaha QT50">
+<div class="stage">
+<div class="title"><div class="kicker">1987 &nbsp; / &nbsp; Yamaha QT50</div><h1>Yamahopper<span>.</span></h1></div>
+<div id="screen" data-model="./yamahopper.glb"><canvas tabindex="0" aria-label="3D moped. Use arrow keys to rotate, plus or minus to zoom and Home to reset. Select parts from the list."></canvas></div>
+<p id="loading" role="status">Opening the model…</p>
+<div class="zoom">
+<button aria-label="Zoom in" id="plus">+</button><button aria-label="Zoom out" id="minus">−</button>
+<button aria-label="Reset view" id="reset" title="Reset view"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3v6h6M3 9a9 9 0 1 1 .4 7"/></svg></button>
+</div>
+</div>
+<div class="angles" role="group" aria-label="Camera views"><button data-view="study">¾ View</button><button data-view="profile">Right</button><button data-view="left">Left</button><button data-view="front">Front</button><button data-view="back">Rear</button><button data-view="rider">Rider</button></div>
+<p id="hint">Drag to rotate · Scroll or pinch to zoom · Select a part to explore</p>
+</section>
+<aside aria-label="Assembly guide">
+<div class="guide-top"><div class="kicker" id="guide-label">Assembly guide</div><button id="split" aria-pressed="false" aria-describedby="spacing" hidden>Separate</button></div>
+<div id="spacing" role="status" hidden>Spacing shows how the assemblies relate. It doesn’t indicate removal order.</div>
+<div id="guide" aria-live="polite"></div>
+<div id="actions" hidden><button id="isolate" aria-pressed="false">Isolate</button><button id="clear">Show all</button></div>
+<div id="article"></div>
+<div id="list" aria-label="Select an assembly" role="group"></div>
+</aside>
+</div>
+<section id="maintenance" class="page" aria-labelledby="maint-title" hidden tabindex="-1">
+<div class="eyebrow">1987 Yamaha QT50 &nbsp; / &nbsp; Owner’s companion</div>
+<h1 id="maint-title">Maintenance<span>.</span></h1>
+<div id="library">
+<p class="lede">Search for a part or symptom, or choose a task below. Each guide includes a visual checklist and links to drawings, manuals and videos.</p>
+<div class="tools"><label for="search" class="sr">Search assemblies, topics and references</label>
+<input id="search" type="search" placeholder="Search tires, oil, cables…" autocomplete="off">
+<div id="filters" role="group" aria-label="Resource type"></div></div>
+<div class="summary"><p id="count" role="status"></p><button id="reset-search" hidden>Clear search</button></div>
+<div id="results"></div>
+</div>
+<div id="entry" hidden></div>
+</section>
+<section id="history" class="page" hidden tabindex="-1" aria-label="Yamahopper history"></section>
+</main>
+<script type="module" src="./study.min.js"></script>
+</body></html>
